@@ -102,6 +102,6 @@ Age: 25
 Patient ID: P201
 Disease: Fever
 ```
-##Result:
+## Result
 program successfull
 
